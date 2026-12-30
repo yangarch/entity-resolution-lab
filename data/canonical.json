@@ -1,0 +1,149 @@
+[
+  {
+    "entity_id": "C01",
+    "name": "블루하버 로보틱스",
+    "aliases": [
+      "Blue Harbor Robotics"
+    ],
+    "domain": "blueharbor.example",
+    "country": "KR",
+    "city": "Seoul",
+    "address": "10 Teheran-ro",
+    "registration": "KR-101"
+  },
+  {
+    "entity_id": "C02",
+    "name": "Blue Harbor Robotics Japan",
+    "aliases": [
+      "Blue Harbor Robotics"
+    ],
+    "domain": "blueharbor.example",
+    "country": "JP",
+    "city": "Tokyo",
+    "address": "2 Marunouchi",
+    "registration": "JP-201"
+  },
+  {
+    "entity_id": "C03",
+    "name": "Blue Harbor Logistics",
+    "aliases": [],
+    "domain": "blueharbor.example",
+    "country": "KR",
+    "city": "Busan",
+    "address": "30 Port Road",
+    "registration": "KR-301"
+  },
+  {
+    "entity_id": "C04",
+    "name": "Mirai Sensors",
+    "aliases": [],
+    "domain": "mirai-sensors.example",
+    "country": "JP",
+    "city": "Osaka",
+    "address": "15 Namba",
+    "registration": "JP-401"
+  },
+  {
+    "entity_id": "C05",
+    "name": "Mirae Sensors",
+    "aliases": [],
+    "domain": "mirae-sensors.example",
+    "country": "KR",
+    "city": "Seoul",
+    "address": "9 Gangnam-daero",
+    "registration": "KR-501"
+  },
+  {
+    "entity_id": "C06",
+    "name": "Northstar Analytics",
+    "aliases": [],
+    "domain": "northstar-analytics.example",
+    "country": "US",
+    "city": "Boston",
+    "address": "101 Harbor Street",
+    "registration": "US-601"
+  },
+  {
+    "entity_id": "C07",
+    "name": "Northstar Analytics",
+    "aliases": [],
+    "domain": "northstar-data.example",
+    "country": "GB",
+    "city": "London",
+    "address": "20 River Road",
+    "registration": "GB-701"
+  },
+  {
+    "entity_id": "C08",
+    "name": "주식회사 서림바이오",
+    "aliases": [
+      "Seorim Biotech",
+      "서림바이오"
+    ],
+    "domain": "seorim-bio.example",
+    "country": "KR",
+    "city": "Daejeon",
+    "address": "5 Science Road",
+    "registration": "KR-801"
+  },
+  {
+    "entity_id": "C09",
+    "name": "Atlas Trading",
+    "aliases": [],
+    "domain": "atlas-trading.example",
+    "country": "SG",
+    "city": "Singapore",
+    "address": "8 Marina Road",
+    "registration": "SG-901"
+  },
+  {
+    "entity_id": "C10",
+    "name": "Arctic Labs",
+    "aliases": [],
+    "domain": "arctic-labs.example",
+    "country": "US",
+    "city": "Seattle",
+    "address": "10 Lake Road",
+    "registration": "US-1001"
+  },
+  {
+    "entity_id": "C11",
+    "name": "Nova Parts",
+    "aliases": [],
+    "domain": "nova-parts.example",
+    "country": "DE",
+    "city": "Berlin",
+    "address": "7 Werkstrasse",
+    "registration": "DE-1101"
+  },
+  {
+    "entity_id": "C12",
+    "name": "Nova Parts",
+    "aliases": [],
+    "domain": "nova-parts.example",
+    "country": "US",
+    "city": "Detroit",
+    "address": "6 Motor Avenue",
+    "registration": "US-1201"
+  },
+  {
+    "entity_id": "C13",
+    "name": "Bright Leaf Energy",
+    "aliases": [],
+    "domain": "brightleaf.example",
+    "country": "GB",
+    "city": "Bristol",
+    "address": "3 Green Lane",
+    "registration": "GB-1301"
+  },
+  {
+    "entity_id": "C14",
+    "name": "Cedar Commerce",
+    "aliases": [],
+    "domain": "cedar-commerce.example",
+    "country": "CA",
+    "city": "Toronto",
+    "address": "1 Market Street",
+    "registration": "CA-1401"
+  }
+]

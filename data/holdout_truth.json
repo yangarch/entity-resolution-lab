@@ -1,0 +1,98 @@
+[
+  {
+    "source": "crm",
+    "record_id": "h01",
+    "entity_id": "C01",
+    "scenario": "Korean legal name"
+  },
+  {
+    "source": "directory",
+    "record_id": "h02",
+    "entity_id": "C03",
+    "scenario": "separate group entity"
+  },
+  {
+    "source": "trade",
+    "record_id": "h03",
+    "entity_id": "C02",
+    "scenario": "registry and shared domain"
+  },
+  {
+    "source": "trade",
+    "record_id": "h04",
+    "entity_id": "C05",
+    "scenario": "similar name distinct country"
+  },
+  {
+    "source": "crm",
+    "record_id": "h05",
+    "entity_id": "C06",
+    "scenario": "same name different domain"
+  },
+  {
+    "source": "directory",
+    "record_id": "h06",
+    "entity_id": null,
+    "scenario": "new legal entity with same label"
+  },
+  {
+    "source": "trade",
+    "record_id": "h07",
+    "entity_id": "C08",
+    "scenario": "cross-language alias"
+  },
+  {
+    "source": "crm",
+    "record_id": "h08",
+    "entity_id": "C10",
+    "scenario": "typo"
+  },
+  {
+    "source": "directory",
+    "record_id": "h09",
+    "entity_id": "C11",
+    "scenario": "shared domain"
+  },
+  {
+    "source": "trade",
+    "record_id": "h10",
+    "entity_id": "C12",
+    "scenario": "shared domain"
+  },
+  {
+    "source": "crm",
+    "record_id": "h11",
+    "entity_id": "C12",
+    "scenario": "ambiguous shared domain"
+  },
+  {
+    "source": "directory",
+    "record_id": "h12",
+    "entity_id": null,
+    "scenario": "different registration"
+  },
+  {
+    "source": "trade",
+    "record_id": "h13",
+    "entity_id": null,
+    "scenario": "unseen legal entity"
+  },
+  {
+    "source": "crm",
+    "record_id": "h14",
+    "entity_id": "C14",
+    "scenario": "name and address"
+  },
+  {
+    "source": "directory",
+    "record_id": "h15",
+    "entity_id": "C13",
+    "scenario": "name and city only"
+  },
+  {
+    "source": "trade",
+    "record_id": "h16",
+    "entity_id": null,
+    "scenario": "shared domain weak name"
+  }
+]

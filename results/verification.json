@@ -1,0 +1,40 @@
+{
+  "postgres_version": "PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2)",
+  "verified_runs": [
+    {
+      "split": "dev",
+      "run_id": "1eaadaadecf2d45c9907",
+      "source_rows": 14,
+      "decision_rows": 14,
+      "canonical_rows": 14,
+      "db_report_exact_match": true,
+      "counts": {
+        "matched": 8,
+        "no_match": 3,
+        "review": 3
+      }
+    },
+    {
+      "split": "holdout",
+      "run_id": "c8b5ac84ec85e9d5ec56",
+      "source_rows": 16,
+      "decision_rows": 16,
+      "canonical_rows": 14,
+      "db_report_exact_match": true,
+      "counts": {
+        "matched": 10,
+        "no_match": 3,
+        "review": 3
+      }
+    }
+  ],
+  "holdout_rerun_identical": true,
+  "holdout_sha256": "36d4c422bc1f9b48c3d753af9c60e6c2f1c280975bc906dfb653fe31d88c62f6",
+  "airflow_dag_success": true,
+  "airflow_tasks": [
+    "prepare_catalog",
+    "match_records",
+    "evaluate_and_store",
+    "quality_gate"
+  ]
+}

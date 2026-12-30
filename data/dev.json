@@ -1,0 +1,142 @@
+[
+  {
+    "source": "directory",
+    "record_id": "d01",
+    "name": "Blue Harbor Robotics Co., Ltd.",
+    "domain": "https://www.blueharbor.example/about",
+    "country": "KR",
+    "city": "Seoul",
+    "address": "10 Teheran-ro",
+    "registration": ""
+  },
+  {
+    "source": "trade",
+    "record_id": "d02",
+    "name": "Blue Harbor Robotics",
+    "domain": "blueharbor.example",
+    "country": "JP",
+    "city": "Tokyo",
+    "address": "2 Marunouchi",
+    "registration": ""
+  },
+  {
+    "source": "crm",
+    "record_id": "d03",
+    "name": "Blue Harbor Robotics",
+    "domain": "blueharbor.example",
+    "country": "",
+    "city": "",
+    "address": "",
+    "registration": ""
+  },
+  {
+    "source": "trade",
+    "record_id": "d04",
+    "name": "Mirai Sensorz",
+    "domain": "mirai-sensors.example",
+    "country": "JP",
+    "city": "Osaka",
+    "address": "",
+    "registration": ""
+  },
+  {
+    "source": "directory",
+    "record_id": "d05",
+    "name": "Northstar Analytics",
+    "domain": "northstar-data.example",
+    "country": "GB",
+    "city": "London",
+    "address": "",
+    "registration": ""
+  },
+  {
+    "source": "crm",
+    "record_id": "d06",
+    "name": "Northstar Analytics",
+    "domain": "unknown.example",
+    "country": "US",
+    "city": "Boston",
+    "address": "",
+    "registration": "US-601"
+  },
+  {
+    "source": "trade",
+    "record_id": "d07",
+    "name": "서림바이오(주)",
+    "domain": "seorim-bio.example",
+    "country": "KR",
+    "city": "Daejeon",
+    "address": "",
+    "registration": ""
+  },
+  {
+    "source": "directory",
+    "record_id": "d08",
+    "name": "Atlas Trading",
+    "domain": "atlas-trading.example",
+    "country": "SG",
+    "city": "Singapore",
+    "address": "",
+    "registration": "SG-9999"
+  },
+  {
+    "source": "crm",
+    "record_id": "d09",
+    "name": "Arctic Labs",
+    "domain": "",
+    "country": "US",
+    "city": "Seattle",
+    "address": "10 Lake Road",
+    "registration": ""
+  },
+  {
+    "source": "trade",
+    "record_id": "d10",
+    "name": "Nova Parts",
+    "domain": "nova-parts.example",
+    "country": "",
+    "city": "",
+    "address": "",
+    "registration": ""
+  },
+  {
+    "source": "directory",
+    "record_id": "d11",
+    "name": "Blue Harbor Consulting",
+    "domain": "blueharbor.example",
+    "country": "KR",
+    "city": "Seoul",
+    "address": "44 Central Road",
+    "registration": "KR-999"
+  },
+  {
+    "source": "crm",
+    "record_id": "d12",
+    "name": "Unrelated Oak Studio",
+    "domain": "oak-studio.example",
+    "country": "AU",
+    "city": "Sydney",
+    "address": "",
+    "registration": ""
+  },
+  {
+    "source": "directory",
+    "record_id": "d13",
+    "name": "Brightleaf Energy",
+    "domain": "brightleaf.example",
+    "country": "GB",
+    "city": "Bristol",
+    "address": "",
+    "registration": ""
+  },
+  {
+    "source": "trade",
+    "record_id": "d14",
+    "name": "Atlas Trading",
+    "domain": "",
+    "country": "SG",
+    "city": "",
+    "address": "",
+    "registration": ""
+  }
+]

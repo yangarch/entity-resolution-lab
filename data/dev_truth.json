@@ -1,0 +1,86 @@
+[
+  {
+    "source": "directory",
+    "record_id": "d01",
+    "entity_id": "C01",
+    "scenario": "suffix/domain/alias"
+  },
+  {
+    "source": "trade",
+    "record_id": "d02",
+    "entity_id": "C02",
+    "scenario": "shared domain and country"
+  },
+  {
+    "source": "crm",
+    "record_id": "d03",
+    "entity_id": "C01",
+    "scenario": "insufficient cross-border evidence"
+  },
+  {
+    "source": "trade",
+    "record_id": "d04",
+    "entity_id": "C04",
+    "scenario": "misspelling"
+  },
+  {
+    "source": "directory",
+    "record_id": "d05",
+    "entity_id": "C07",
+    "scenario": "same name in two countries"
+  },
+  {
+    "source": "crm",
+    "record_id": "d06",
+    "entity_id": "C06",
+    "scenario": "exact registry despite changed domain"
+  },
+  {
+    "source": "trade",
+    "record_id": "d07",
+    "entity_id": "C08",
+    "scenario": "Korean legal suffix"
+  },
+  {
+    "source": "directory",
+    "record_id": "d08",
+    "entity_id": null,
+    "scenario": "registration conflict/new company"
+  },
+  {
+    "source": "crm",
+    "record_id": "d09",
+    "entity_id": "C10",
+    "scenario": "name and full address"
+  },
+  {
+    "source": "trade",
+    "record_id": "d10",
+    "entity_id": "C11",
+    "scenario": "shared name/domain ambiguous"
+  },
+  {
+    "source": "directory",
+    "record_id": "d11",
+    "entity_id": null,
+    "scenario": "distinct affiliate"
+  },
+  {
+    "source": "crm",
+    "record_id": "d12",
+    "entity_id": null,
+    "scenario": "new company"
+  },
+  {
+    "source": "directory",
+    "record_id": "d13",
+    "entity_id": "C13",
+    "scenario": "joined token"
+  },
+  {
+    "source": "trade",
+    "record_id": "d14",
+    "entity_id": "C09",
+    "scenario": "name without corroboration"
+  }
+]

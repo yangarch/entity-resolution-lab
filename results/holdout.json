@@ -1,0 +1,1148 @@
+{
+  "run_id": "c8b5ac84ec85e9d5ec56",
+  "split": "holdout",
+  "index": "entity-lab-v1-104680e6c0c6f26d10bf",
+  "policy": {
+    "version": "legal-entity-v1",
+    "threshold": 0.75,
+    "top_k": 5,
+    "margin": 0.12
+  },
+  "metrics": {
+    "baseline": {
+      "rows": 16,
+      "expected_matches": 12,
+      "tp": 7,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.875,
+      "recall": 0.5833,
+      "statuses": {
+        "matched": 8,
+        "review": 5,
+        "no_match": 3
+      },
+      "errors": [
+        {
+          "record_id": "h05",
+          "expected": "C06",
+          "predicted": null,
+          "status": "review",
+          "scenario": "same name different domain"
+        },
+        {
+          "record_id": "h08",
+          "expected": "C10",
+          "predicted": null,
+          "status": "no_match",
+          "scenario": "typo"
+        },
+        {
+          "record_id": "h09",
+          "expected": "C11",
+          "predicted": null,
+          "status": "review",
+          "scenario": "shared domain"
+        },
+        {
+          "record_id": "h10",
+          "expected": "C12",
+          "predicted": null,
+          "status": "review",
+          "scenario": "shared domain"
+        },
+        {
+          "record_id": "h11",
+          "expected": "C12",
+          "predicted": null,
+          "status": "review",
+          "scenario": "ambiguous shared domain"
+        },
+        {
+          "record_id": "h12",
+          "expected": null,
+          "predicted": "C09",
+          "status": "matched",
+          "scenario": "different registration"
+        }
+      ]
+    },
+    "resolution": {
+      "rows": 16,
+      "expected_matches": 12,
+      "tp": 10,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "candidate_recall": 1.0,
+      "statuses": {
+        "matched": 10,
+        "no_match": 3,
+        "review": 3
+      },
+      "errors": [
+        {
+          "record_id": "h11",
+          "expected": "C12",
+          "predicted": null,
+          "status": "review",
+          "scenario": "ambiguous shared domain"
+        },
+        {
+          "record_id": "h15",
+          "expected": "C13",
+          "predicted": null,
+          "status": "review",
+          "scenario": "name and city only"
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "source": "crm",
+      "record_id": "h01",
+      "raw": {
+        "source": "crm",
+        "record_id": "h01",
+        "name": "블루하버 로보틱스 주식회사",
+        "domain": "http://www.blueharbor.example",
+        "country": "KR",
+        "city": "Seoul",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "블루하버 로보틱스"
+        ],
+        "compact_names": [
+          "블루하버로보틱스"
+        ],
+        "domain": "blueharbor.example",
+        "country": "KR",
+        "city": "seoul",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C01",
+          "search_score": 27.661922,
+          "score": 0.9,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C02",
+          "search_score": 5.821149,
+          "score": 0.3,
+          "blocked": true,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.0,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C03",
+          "search_score": 5.821149,
+          "score": 0.3,
+          "blocked": false,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.0,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C01",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C01"
+      }
+    },
+    {
+      "source": "directory",
+      "record_id": "h02",
+      "raw": {
+        "source": "directory",
+        "record_id": "h02",
+        "name": "Blue Harbor Logistics Ltd",
+        "domain": "blueharbor.example",
+        "country": "KR",
+        "city": "Busan",
+        "address": "30 Port Road",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "blue harbor logistics"
+        ],
+        "compact_names": [
+          "blueharborlogistics"
+        ],
+        "domain": "blueharbor.example",
+        "country": "KR",
+        "city": "busan",
+        "address": "30 port road",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C03",
+          "search_score": 35.425037,
+          "score": 1.0,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": true,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C02",
+          "search_score": 11.436153,
+          "score": 0.7459,
+          "blocked": true,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.8108,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C01",
+          "search_score": 10.213889,
+          "score": 0.7459,
+          "blocked": false,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.8108,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C03",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C03"
+      }
+    },
+    {
+      "source": "trade",
+      "record_id": "h03",
+      "raw": {
+        "source": "trade",
+        "record_id": "h03",
+        "name": "Blue Harbor Robotics Japan KK",
+        "domain": "blueharbor.example",
+        "country": "JP",
+        "city": "Tokyo",
+        "address": "",
+        "registration": "JP-201"
+      },
+      "normalized": {
+        "names": [
+          "blue harbor robotics japan"
+        ],
+        "compact_names": [
+          "blueharborroboticsjapan"
+        ],
+        "domain": "blueharbor.example",
+        "country": "JP",
+        "city": "tokyo",
+        "address": "",
+        "registration_key": "JP:jp201"
+      },
+      "candidates": [
+        {
+          "entity_id": "C02",
+          "search_score": 78.67963,
+          "score": 1.0,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": true,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C01",
+          "search_score": 12.918075,
+          "score": 0.7829,
+          "blocked": true,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 0.878,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C03",
+          "search_score": 11.464704,
+          "score": 0.6929,
+          "blocked": true,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.7143,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C02",
+      "reason": "registry",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C02"
+      }
+    },
+    {
+      "source": "trade",
+      "record_id": "h04",
+      "raw": {
+        "source": "trade",
+        "record_id": "h04",
+        "name": "Mirae Sensors",
+        "domain": "mirae-sensors.example",
+        "country": "KR",
+        "city": "Seoul",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "mirae sensors"
+        ],
+        "compact_names": [
+          "miraesensors"
+        ],
+        "domain": "mirae-sensors.example",
+        "country": "KR",
+        "city": "seoul",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C05",
+          "search_score": 33.35761,
+          "score": 0.9,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C04",
+          "search_score": 10.490547,
+          "score": 0.5042,
+          "blocked": true,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.9167,
+            "domain_equal": false,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C05",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C05"
+      }
+    },
+    {
+      "source": "crm",
+      "record_id": "h05",
+      "raw": {
+        "source": "crm",
+        "record_id": "h05",
+        "name": "Northstar Analytics",
+        "domain": "northstar-analytics.example",
+        "country": "US",
+        "city": "Boston",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "northstar analytics"
+        ],
+        "compact_names": [
+          "northstaranalytics"
+        ],
+        "domain": "northstar-analytics.example",
+        "country": "US",
+        "city": "boston",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C06",
+          "search_score": 28.899263,
+          "score": 0.9,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C07",
+          "search_score": 19.688925,
+          "score": 0.55,
+          "blocked": true,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": false,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C06",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "review",
+        "entity_id": null
+      }
+    },
+    {
+      "source": "directory",
+      "record_id": "h06",
+      "raw": {
+        "source": "directory",
+        "record_id": "h06",
+        "name": "Northstar Analytics",
+        "domain": "northstar-analytics.example",
+        "country": "CA",
+        "city": "Toronto",
+        "address": "4 Bay Street",
+        "registration": "CA-999"
+      },
+      "normalized": {
+        "names": [
+          "northstar analytics"
+        ],
+        "compact_names": [
+          "northstaranalytics"
+        ],
+        "domain": "northstar-analytics.example",
+        "country": "CA",
+        "city": "toronto",
+        "address": "4 bay street",
+        "registration_key": "CA:ca999"
+      },
+      "candidates": [
+        {
+          "entity_id": "C06",
+          "search_score": 28.899263,
+          "score": 0.85,
+          "blocked": true,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C07",
+          "search_score": 19.688925,
+          "score": 0.55,
+          "blocked": true,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": false,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "no_match",
+      "entity_id": null,
+      "reason": "no_eligible_candidate",
+      "baseline": {
+        "status": "review",
+        "entity_id": null
+      }
+    },
+    {
+      "source": "trade",
+      "record_id": "h07",
+      "raw": {
+        "source": "trade",
+        "record_id": "h07",
+        "name": "Seorim Biotech Inc",
+        "domain": "seorim-bio.example",
+        "country": "KR",
+        "city": "Daejeon",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "seorim biotech"
+        ],
+        "compact_names": [
+          "seorimbiotech"
+        ],
+        "domain": "seorim-bio.example",
+        "country": "KR",
+        "city": "daejeon",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C08",
+          "search_score": 33.030178,
+          "score": 0.9,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C08",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C08"
+      }
+    },
+    {
+      "source": "crm",
+      "record_id": "h08",
+      "raw": {
+        "source": "crm",
+        "record_id": "h08",
+        "name": "Arctik Labs",
+        "domain": "arctic-labs.example",
+        "country": "US",
+        "city": "Seattle",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "arctik labs"
+        ],
+        "compact_names": [
+          "arctiklabs"
+        ],
+        "domain": "arctic-labs.example",
+        "country": "US",
+        "city": "seattle",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C10",
+          "search_score": 20.98796,
+          "score": 0.845,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 0.9,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C10",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "no_match",
+        "entity_id": null
+      }
+    },
+    {
+      "source": "directory",
+      "record_id": "h09",
+      "raw": {
+        "source": "directory",
+        "record_id": "h09",
+        "name": "Nova Parts GmbH",
+        "domain": "nova-parts.example",
+        "country": "DE",
+        "city": "Berlin",
+        "address": "7 Werkstrasse",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "nova parts"
+        ],
+        "compact_names": [
+          "novaparts"
+        ],
+        "domain": "nova-parts.example",
+        "country": "DE",
+        "city": "berlin",
+        "address": "7 werkstrasse",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C11",
+          "search_score": 31.461132,
+          "score": 1.0,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": true,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C12",
+          "search_score": 26.855963,
+          "score": 0.85,
+          "blocked": true,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C11",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "review",
+        "entity_id": null
+      }
+    },
+    {
+      "source": "trade",
+      "record_id": "h10",
+      "raw": {
+        "source": "trade",
+        "record_id": "h10",
+        "name": "Nova Parts LLC",
+        "domain": "nova-parts.example",
+        "country": "US",
+        "city": "Detroit",
+        "address": "",
+        "registration": "US-1201"
+      },
+      "normalized": {
+        "names": [
+          "nova parts"
+        ],
+        "compact_names": [
+          "novaparts"
+        ],
+        "domain": "nova-parts.example",
+        "country": "US",
+        "city": "detroit",
+        "address": "",
+        "registration_key": "US:us1201"
+      },
+      "candidates": [
+        {
+          "entity_id": "C12",
+          "search_score": 72.90766,
+          "score": 1.0,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": true,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C11",
+          "search_score": 26.855963,
+          "score": 0.85,
+          "blocked": true,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C12",
+      "reason": "registry",
+      "baseline": {
+        "status": "review",
+        "entity_id": null
+      }
+    },
+    {
+      "source": "crm",
+      "record_id": "h11",
+      "raw": {
+        "source": "crm",
+        "record_id": "h11",
+        "name": "Nova Parts",
+        "domain": "nova-parts.example",
+        "country": "",
+        "city": "",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "nova parts"
+        ],
+        "compact_names": [
+          "novaparts"
+        ],
+        "domain": "nova-parts.example",
+        "country": "",
+        "city": "",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C11",
+          "search_score": 26.855963,
+          "score": 0.85,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C12",
+          "search_score": 26.855963,
+          "score": 0.85,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "review",
+      "entity_id": null,
+      "reason": "ambiguous_candidates",
+      "baseline": {
+        "status": "review",
+        "entity_id": null
+      }
+    },
+    {
+      "source": "directory",
+      "record_id": "h12",
+      "raw": {
+        "source": "directory",
+        "record_id": "h12",
+        "name": "Atlas Trading",
+        "domain": "atlas-trading.example",
+        "country": "SG",
+        "city": "Singapore",
+        "address": "20 Harbor Road",
+        "registration": "SG-999"
+      },
+      "normalized": {
+        "names": [
+          "atlas trading"
+        ],
+        "compact_names": [
+          "atlastrading"
+        ],
+        "domain": "atlas-trading.example",
+        "country": "SG",
+        "city": "singapore",
+        "address": "20 harbor road",
+        "registration_key": "SG:sg999"
+      },
+      "candidates": [
+        {
+          "entity_id": "C09",
+          "search_score": 34.51252,
+          "score": 0.9,
+          "blocked": true,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": true
+          }
+        }
+      ],
+      "status": "no_match",
+      "entity_id": null,
+      "reason": "no_eligible_candidate",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C09"
+      }
+    },
+    {
+      "source": "trade",
+      "record_id": "h13",
+      "raw": {
+        "source": "trade",
+        "record_id": "h13",
+        "name": "Unknown Maritime",
+        "domain": "unknown-maritime.example",
+        "country": "NL",
+        "city": "Rotterdam",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "unknown maritime"
+        ],
+        "compact_names": [
+          "unknownmaritime"
+        ],
+        "domain": "unknown-maritime.example",
+        "country": "NL",
+        "city": "rotterdam",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [],
+      "status": "no_match",
+      "entity_id": null,
+      "reason": "no_eligible_candidate",
+      "baseline": {
+        "status": "no_match",
+        "entity_id": null
+      }
+    },
+    {
+      "source": "crm",
+      "record_id": "h14",
+      "raw": {
+        "source": "crm",
+        "record_id": "h14",
+        "name": "Cedar Commerce",
+        "domain": "",
+        "country": "CA",
+        "city": "Toronto",
+        "address": "1 Market Street",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "cedar commerce"
+        ],
+        "compact_names": [
+          "cedarcommerce"
+        ],
+        "domain": "",
+        "country": "CA",
+        "city": "toronto",
+        "address": "1 market street",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C14",
+          "search_score": 29.90735,
+          "score": 0.8,
+          "blocked": false,
+          "corroborated": true,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": false,
+            "city_equal": true,
+            "address_equal": true,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "matched",
+      "entity_id": "C14",
+      "reason": "corroborated_match",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C14"
+      }
+    },
+    {
+      "source": "directory",
+      "record_id": "h15",
+      "raw": {
+        "source": "directory",
+        "record_id": "h15",
+        "name": "Bright Leaf Energy",
+        "domain": "",
+        "country": "GB",
+        "city": "Bristol",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "bright leaf energy"
+        ],
+        "compact_names": [
+          "brightleafenergy"
+        ],
+        "domain": "",
+        "country": "GB",
+        "city": "bristol",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C13",
+          "search_score": 28.284512,
+          "score": 0.6,
+          "blocked": false,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 1.0,
+            "domain_equal": false,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "review",
+      "entity_id": null,
+      "reason": "insufficient_evidence",
+      "baseline": {
+        "status": "matched",
+        "entity_id": "C13"
+      }
+    },
+    {
+      "source": "trade",
+      "record_id": "h16",
+      "raw": {
+        "source": "trade",
+        "record_id": "h16",
+        "name": "Blue Harbor Ventures",
+        "domain": "blueharbor.example",
+        "country": "KR",
+        "city": "Seoul",
+        "address": "",
+        "registration": ""
+      },
+      "normalized": {
+        "names": [
+          "blue harbor ventures"
+        ],
+        "compact_names": [
+          "blueharborventures"
+        ],
+        "domain": "blueharbor.example",
+        "country": "KR",
+        "city": "seoul",
+        "address": "",
+        "registration_key": ""
+      },
+      "candidates": [
+        {
+          "entity_id": "C03",
+          "search_score": 11.464704,
+          "score": 0.6568,
+          "blocked": false,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.6486,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C02",
+          "search_score": 11.436153,
+          "score": 0.6667,
+          "blocked": true,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.6667,
+            "domain_equal": true,
+            "city_equal": false,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": true,
+            "registration_conflict": false
+          }
+        },
+        {
+          "entity_id": "C01",
+          "search_score": 10.213889,
+          "score": 0.7167,
+          "blocked": false,
+          "corroborated": false,
+          "evidence": {
+            "name_similarity": 0.6667,
+            "domain_equal": true,
+            "city_equal": true,
+            "address_equal": false,
+            "registration_equal": false,
+            "country_conflict": false,
+            "registration_conflict": false
+          }
+        }
+      ],
+      "status": "review",
+      "entity_id": null,
+      "reason": "insufficient_evidence",
+      "baseline": {
+        "status": "no_match",
+        "entity_id": null
+      }
+    }
+  ],
+  "postgres_counts": {
+    "matched": 10,
+    "no_match": 3,
+    "review": 3
+  }
+}

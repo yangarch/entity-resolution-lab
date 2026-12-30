@@ -1,0 +1,51 @@
+name: entity-resolution-lab
+services:
+  search:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.19.0
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+    ports:
+      - "127.0.0.1:19200:9200"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:9200/_cluster/health?wait_for_status=yellow"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: entity_lab
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: local-lab-only
+    ports:
+      - "127.0.0.1:15432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lab -d entity_lab"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - data:/var/lib/postgresql/data
+  airflow:
+    profiles: ["airflow"]
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    environment:
+      ER_ES_URL: http://search:9200
+      ER_PG_DSN: postgresql://lab:local-lab-only@db:5432/entity_lab
+      PYTHONPATH: /opt/airflow/lab
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/lab/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    volumes:
+      - .:/opt/airflow/lab:ro
+    depends_on:
+      search:
+        condition: service_healthy
+      db:
+        condition: service_healthy
+    command: ["bash", "-c", "airflow db migrate && airflow dags test entity_resolution_lab 2026-12-30"]
+volumes:
+  data:
